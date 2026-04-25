@@ -66,14 +66,11 @@ export default function App() {
 
       {/* TopNavBar (Semantic Shell) */}
       <header className="bg-[#0F1011]/80 backdrop-blur-md full-width top-0 border-b border-zinc-800 shadow-2xl transition-all duration-300 ease-in-out fixed left-0 w-full z-50 flex justify-between items-center px-12 py-5 hidden md:flex">
-        <div className="flex items-center gap-2 text-[#B68D68]">
-          <span className="material-symbols-outlined text-3xl">history_edu</span>
-          <span className="font-black tracking-widest uppercase text-sm">GHOSTWRITER PRO</span>
+        <div className="flex items-center gap-2">
+          <img src="/logo.png" alt="Ghostwriter Pro" className="h-10 w-auto" />
         </div>
         <nav className="flex gap-8 text-sm font-medium uppercase tracking-widest text-zinc-400">
           <a className="hover:text-[#FFFFFF] transition-colors duration-300" href="#methodology">Metodologia</a>
-          <a className="hover:text-[#FFFFFF] transition-colors duration-300" href="#comparison">Comparação</a>
-          <a className="hover:text-[#FFFFFF] transition-colors duration-300" href="#pricing">Preços</a>
           <a className="hover:text-[#FFFFFF] transition-colors duration-300" href="#testimonials">Depoimentos</a>
         </nav>
         <a href="#form" className="bg-[#B68D68] hover:bg-[#a37c59] text-[#0F1011] font-black text-xs uppercase tracking-tighter px-6 py-3 rounded-lg transition-colors">
@@ -123,6 +120,36 @@ export default function App() {
                 <span className="material-symbols-outlined text-[#B68D68] text-4xl mb-6 group-hover:scale-110 transition-transform block">trending_down</span>
                 <h3 className="text-2xl font-bold text-[#FFFFFF] mb-4 uppercase tracking-tighter">Perda de Autoridade</h3>
                 <p className="text-zinc-400 text-sm leading-relaxed">Concorrentes com menos experiência estão ganhando espaço por terem um livro publicado.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        {/* Testimonials Section */}
+        <section id="testimonials" className="py-24 px-6 md:px-12 bg-transparent z-10 relative">
+          <div className="max-w-6xl mx-auto">
+            <div className="text-center mb-16">
+              <h2 className="text-4xl md:text-5xl font-black tracking-tighter uppercase text-[#FFFFFF] mb-4">O que Nossos Autores Dizem</h2>
+              <p className="text-zinc-400 text-lg">Eles decidiram eternizar seus legados e recomendam o nosso trabalho executivo.</p>
+            </div>
+            <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+              <div className="bg-[#1F2123]/80 backdrop-blur-xl border border-[#303031] p-8 rounded-3xl transition-colors hover:border-[#B68D68]/50 group">
+                <span className="material-symbols-outlined text-[#B68D68] text-4xl mb-6 block">format_quote</span>
+                <p className="text-zinc-400 text-sm leading-relaxed mb-6 italic">"O Forja Ghostwriter Pro foi essencial para estruturar meu livro sobre ser mãe de autista. A equipe conseguiu captar exatamente a minha essência e experiência, transformando em uma obra incrível e sensível."</p>
+                <h3 className="text-lg font-bold text-[#FFFFFF] uppercase tracking-tighter">Soraia Mattos</h3>
+                <p className="text-[#B68D68] text-[10px] uppercase tracking-widest font-bold">Autora sobre Maternidade e Autismo</p>
+              </div>
+              <div className="bg-[#1F2123]/80 backdrop-blur-xl border border-[#303031] p-8 rounded-3xl transition-colors hover:border-[#B68D68]/50 group">
+                <span className="material-symbols-outlined text-[#B68D68] text-4xl mb-6 block">format_quote</span>
+                <p className="text-zinc-400 text-sm leading-relaxed mb-6 italic">"Escrever sobre gestão de pessoas em eventos parecia um desafio por falta de tempo. O serviço executivo do Forja foi impecável e muito profissional do início ao fim. Fiquei muito satisfeita."</p>
+                <h3 className="text-lg font-bold text-[#FFFFFF] uppercase tracking-tighter">Jussara Felix</h3>
+                <p className="text-[#B68D68] text-[10px] uppercase tracking-widest font-bold">Autora sobre Gestão em Eventos</p>
+              </div>
+              <div className="bg-[#1F2123]/80 backdrop-blur-xl border border-[#303031] p-8 rounded-3xl transition-colors hover:border-[#B68D68]/50 group">
+                <span className="material-symbols-outlined text-[#B68D68] text-4xl mb-6 block">format_quote</span>
+                <p className="text-zinc-400 text-sm leading-relaxed mb-6 italic">"Produzir um livro sobre gestão de finanças para donas de casa mudou minha autoridade no mercado. O trabalho superou todas as expectativas e eu recomendo o Forja de olhos fechados!"</p>
+                <h3 className="text-lg font-bold text-[#FFFFFF] uppercase tracking-tighter">Zilene Borges</h3>
+                <p className="text-[#B68D68] text-[10px] uppercase tracking-widest font-bold">Autora sobre Gestão de Finanças</p>
               </div>
             </div>
           </div>
@@ -195,9 +222,8 @@ export default function App() {
 
         {/* Footer (Semantic Shell) */}
         <footer className="px-6 md:px-12 py-8 border-t border-[#303031] flex flex-col md:flex-row justify-between items-center gap-6 z-10 relative bg-[#0F1011] mt-auto">
-          <div className="flex items-center gap-2 text-[#B68D68]">
-            <span className="material-symbols-outlined text-3xl">history_edu</span>
-            <span className="font-black tracking-widest uppercase text-sm">GHOSTWRITER PRO</span>
+          <div className="flex items-center gap-2">
+            <img src="/logo.png" alt="Ghostwriter Pro" className="h-10 w-auto" />
           </div>
           <div className="flex flex-wrap justify-center gap-6">
             <a className="text-[10px] text-zinc-500 font-bold uppercase tracking-widest hover:text-[#B68D68] transition-colors" href="#">Briefing Executivo</a>
